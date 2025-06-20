@@ -1,0 +1,9 @@
+## Rotas Alunos
+## Rotas Responsáveis
+## Rotas Professores
+## Rotas Turma
+## Rotas Frequencia
+## Rotas Avaliações
+## Rotas Refeições
+## Rotas Ocorrencias
+## Rotas Comunicados
