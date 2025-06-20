@@ -32,7 +32,7 @@ CREATE TABLE comunicados (
 );
 ```
 
-## Campos do Modelo
+## Campos da Model
 * comunicado_id: Chave primária, auto-incremento.
 * aluno_id: ID do aluno relacionado ao comunicado.
 * turma_id: ID da turma relacionada ao comunicado.
