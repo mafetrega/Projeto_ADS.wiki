@@ -75,6 +75,9 @@ O objetivo é gerenciar informações de alunos, professores, turmas, frequênci
 - NGINX
 - Swagger (documentação da API)
 
+## [Banco de Dados](Banco-de-Dados)
+![](https://github.com/mafetrega/Projeto_ADS/blob/main/docs/Diagrama.png)
+
 ## Controllers
 * [Controller Alunos](Controllers#controller-alunos)
 * [Controller Responsáveis](Controllers#controller-responsaveis)
