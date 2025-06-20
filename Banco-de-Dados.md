@@ -1,6 +1,7 @@
 # Banco de Dados - Sistema Escolar
 
-Este banco de dados foi projetado para o Sistema Escolar, utilizando PostgreSQL. Ele armazena informações essenciais para o gerenciamento de alunos, professores, turmas, frequência, avaliações, refeições e comunicados.
+Este banco de dados foi projetado para o Sistema Escolar, utilizando PostgreSQL. 
+Ele armazena informações essenciais para o gerenciamento de alunos, professores, turmas, frequência, avaliações, refeições e comunicados.
 
 ## Estrutura das Tabelas
 
@@ -105,14 +106,11 @@ Armazena comunicados e ocorrências.
 ## Inicialização
 
 O script de criação das tabelas está em [`docker/postgres/init/init.sql`](https://github.com/mafetrega/Projeto_ADS/blob/main/docker/postgres/init/init.sql).
+
 Os dados de exemplo são inseridos por [`docker/postgres/init/inserts.sql`](https://github.com/mafetrega/Projeto_ADS/blob/main/docker/postgres/init/inserts.sql).
 
 ## Observações
 
-- As chaves estrangeiras garantem a integridade referencial.
 - Os campos opcionais (NULL) permitem comunicados gerais para turmas ou toda a escola.
-- O banco foi modelado para facilitar consultas e integrações com o backend Node.js/Express.
 
 ---
-
-Dúvidas ou sugestões? Abra uma issue no repositório!
