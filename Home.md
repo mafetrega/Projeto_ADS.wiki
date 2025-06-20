@@ -86,6 +86,17 @@ O objetivo é gerenciar informações de alunos, professores, turmas, frequênci
 * [Controller Ocorrencias](Controllers#controller-ocorrencias)
 * [Controller Comunicados](Controllers#controller-comunicados)
 
+## Models
+* [Model Alunos](Models#model-alunos)
+* [Model Responsáveis](Models#model-responsaveis)
+* [Model Professores](Models#model-professores)
+* [Model Turma](Models#model-turma)
+* [Model Frequencia](Models#model-frequencia)
+* [Model Avaliações](Models#model-avaliacoes)
+* [Model Refeições](Models#model-refeicoes)
+* [Model Ocorrencias](Models#model-ocorrencias)
+* [Model Comunicados](Models#model-comunicados)
+
 ## Autores
 
 - Guilherme Almeida Silva - 6324521
