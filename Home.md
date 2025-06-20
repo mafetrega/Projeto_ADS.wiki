@@ -76,9 +76,9 @@ O objetivo é gerenciar informações de alunos, professores, turmas, frequênci
 - Swagger (documentação da API)
 
 ## Controllers
-- [Controller Alunos](Controllers#controller-alunos)
-- [Controller Responsáveis](Controllers#controller-responsaveis)
-- [Controller Professores](Controllers#controller-professores)
+* [Controller Alunos](Controllers#controller-alunos)
+* [Controller Responsáveis](Controllers#controller-responsaveis)
+* [Controller Professores](Controllers#controller-professores)
 * [Controller Turma](Controllers#controller-turma)
 * [Controller Frequencia](Controllers#controller-frequencia)
 * [Controller Avaliações](Controllers#controller-avaliacoes)
