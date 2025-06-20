@@ -1,0 +1,9 @@
+## Model Alunos
+## Model Responsáveis
+## Model Professores
+## Model Turma
+## Model Frequencia
+## Model Avaliações
+## Model Refeições
+## Model Ocorrencias
+## Model Comunicados
