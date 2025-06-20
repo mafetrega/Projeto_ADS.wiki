@@ -104,8 +104,8 @@ Armazena comunicados e ocorrências.
 
 ## Inicialização
 
-O script de criação das tabelas está em [`docker/postgres/init/init.sql`](docker/postgres/init/init.sql).  
-Os dados de exemplo são inseridos por [`docker/postgres/init/inserts.sql`](docker/postgres/init/inserts.sql).
+O script de criação das tabelas está em [`docker/postgres/init/init.sql`](https://github.com/mafetrega/Projeto_ADS/blob/main/docker/postgres/init/init.sql).
+Os dados de exemplo são inseridos por [`docker/postgres/init/inserts.sql`](https://github.com/mafetrega/Projeto_ADS/blob/main/docker/postgres/init/inserts.sql).
 
 ## Observações
 
