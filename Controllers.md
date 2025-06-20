@@ -1,0 +1,9 @@
+# Controller Alunos
+# Controller Responsáveis
+# Controller Professores
+# Controller Turma
+# Controller Frequencia
+# Controller Avaliações
+# Controller Refeições
+# Controller Ocorrencias
+# Controller Comunicados
