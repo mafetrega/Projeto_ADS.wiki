@@ -21,7 +21,3 @@ Ele utiliza a Model [`ModelComunicados`](https://github.com/mafetrega/Projeto_AD
   - `limit`: Define a quantidade máxima de registros para retornar.
   - `offset`: Define a quantidade de registros para pular antes de começar a listar.
 
-### Requisição:
-```
-GET /api/Comunicados?limit=10&offset=0
-```
