@@ -1,8 +1,6 @@
 Este banco de dados foi projetado para o Sistema Escolar, utilizando PostgreSQL. 
 Ele armazena informações essenciais para o gerenciamento de alunos, professores, turmas, frequência, avaliações, refeições e comunicados.
 
-# Tabelas
-
 ## 1. responsaveis
 Armazena os responsáveis pelos alunos.
 - **responsavel_id** (PK)
@@ -72,7 +70,7 @@ WHERE professor_id = 1;
 
 ```
 
-### 3. turma
+## 3. turma
 Representa as turmas da escola.
 - **turma_id** (PK)
 - nome
@@ -103,7 +101,7 @@ DELETE FROM turma
 WHERE turma_id = 1;
 ```
 
-### 4. alunos
+## 4. alunos
 Armazena os alunos matriculados.
 - **aluno_id** (PK)
 - nome
@@ -139,7 +137,7 @@ DELETE FROM alunos
 WHERE aluno_id = 1;
 ```
 
-### 5. frequencia
+## 5. frequencia
 Registra a presença dos alunos.
 - **frequenciaid** (PK)
 - aluno_id (FK → alunos)
@@ -170,7 +168,7 @@ DELETE FROM frequencia
 WHERE frequenciaid = 1;
 ```
 
-### 6. avaliacoes
+## 6. avaliacoes
 Registra avaliações e notas dos alunos.
 - **avaliacao_id** (PK)
 - aluno_id (FK → alunos)
@@ -203,7 +201,7 @@ DELETE FROM avaliacoes
 WHERE avaliacao_id = 1;
 ```
 
-### 7. refeicoes
+## 7. refeicoes
 Registra as refeições servidas.
 - **refeicao_id** (PK)
 - data
@@ -233,7 +231,7 @@ DELETE FROM refeicoes
 WHERE refeicao_id = 1;
 ```
 
-### 8. comunicados
+## 8. comunicados
 Armazena comunicados e ocorrências.
 - **comunicado_id** (PK)
 - aluno_id (FK → alunos, pode ser nulo)
