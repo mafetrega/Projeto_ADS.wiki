@@ -81,6 +81,29 @@ Representa as turmas da escola.
 - anoletivo
 - descricao
 
+###Queries
+
+```SQL
+-- SELECT todos
+SELECT * FROM turma;
+
+-- SELECT por ID
+SELECT * FROM turma WHERE turma_id = 1;
+
+-- INSERT
+INSERT INTO turma (nome, professor_id, anoletivo, descricao)
+VALUES ('Turma A', 1, '2025', 'Turma do primeiro ano');
+
+-- UPDATE
+UPDATE turma
+SET anoletivo = '2026'
+WHERE turma_id = 1;
+
+-- DELETE
+DELETE FROM turma
+WHERE turma_id = 1;
+```
+
 ### 4. alunos
 Armazena os alunos matriculados.
 - **aluno_id** (PK)
@@ -95,6 +118,28 @@ Armazena os alunos matriculados.
 - datamatricula
 - observacoes
 
+###Queries
+```SQL
+-- SELECT todos
+SELECT * FROM alunos;
+
+-- SELECT por ID
+SELECT * FROM alunos WHERE aluno_id = 1;
+
+-- INSERT
+INSERT INTO alunos (nome, data_nascimento, sexo, endereco, telefone, email, responsavel_id, turma_id, datamatricula, observacoes)
+VALUES ('Lucas Pereira', '2018-05-10', 'M', 'Rua C, 789', '11966666666', 'lucas@email.com', 1, 1, '2025-02-01', '');
+
+-- UPDATE
+UPDATE alunos
+SET telefone = '11955555555'
+WHERE aluno_id = 1;
+
+-- DELETE
+DELETE FROM alunos
+WHERE aluno_id = 1;
+```
+
 ### 5. frequencia
 Registra a presença dos alunos.
 - **frequenciaid** (PK)
@@ -103,6 +148,28 @@ Registra a presença dos alunos.
 - data
 - presente
 - observacoes
+
+###Queries
+```SQL
+-- SELECT todos
+SELECT * FROM frequencia;
+
+-- SELECT por ID
+SELECT * FROM frequencia WHERE frequenciaid = 1;
+
+-- INSERT
+INSERT INTO frequencia (aluno_id, turma_id, data, presente, observacoes)
+VALUES (1, 1, '2025-06-24', TRUE, '');
+
+-- UPDATE
+UPDATE frequencia
+SET presente = FALSE
+WHERE frequenciaid = 1;
+
+-- DELETE
+DELETE FROM frequencia
+WHERE frequenciaid = 1;
+```
 
 ### 6. avaliacoes
 Registra avaliações e notas dos alunos.
@@ -115,6 +182,28 @@ Registra avaliações e notas dos alunos.
 - nota
 - observacoes
 
+###Queries
+```SQL
+-- SELECT todos
+SELECT * FROM avaliacoes;
+
+-- SELECT por ID
+SELECT * FROM avaliacoes WHERE avaliacao_id = 1;
+
+-- INSERT
+INSERT INTO avaliacoes (aluno_id, turma_id, professor_id, data_avaliacao, tipoavaliacao, nota, observacoes)
+VALUES (1, 1, 1, '2025-06-20', 'Prova', 9.5, '');
+
+-- UPDATE
+UPDATE avaliacoes
+SET nota = 10.0
+WHERE avaliacao_id = 1;
+
+-- DELETE
+DELETE FROM avaliacoes
+WHERE avaliacao_id = 1;
+```
+
 ### 7. refeicoes
 Registra as refeições servidas.
 - **refeicao_id** (PK)
@@ -122,6 +211,8 @@ Registra as refeições servidas.
 - tipo_refeicao
 - descricao
 - observacoes
+
+
 
 ### 8. comunicados
 Armazena comunicados e ocorrências.
