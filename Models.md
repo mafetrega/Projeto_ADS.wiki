@@ -1,20 +1,64 @@
-## Model Alunos
-## Model Responsáveis
-## Model Professores
-## Model Turma
-## Model Frequencia
-## Model Avaliações
-## Model Refeições
-## Model Ocorrencias
-## Model Comunicados
+# Model Alunos
+# Model Responsáveis
+# Model Professores
+# Model Turma
+# Model Frequencia
+# Model Avaliações
+# ModelAvaliacoes.js
 
-Arquivo: [ModelComunicados.js](https://github.com/mafetrega/Projeto_ADS/blob/main/app/Models/ModelsComunicados/ModelComunicados.js)
+Este arquivo define o modelo Sequelize para a tabela `avaliacoes` do banco de dados.
 
+## Estrutura da Tabela
+
+A tabela `avaliacoes` armazena registros de avaliações realizadas para alunos em turmas, com informações sobre o professor, tipo, nota e observações.
+
+### Exemplo de Estrutura SQL
+
+```sql
+CREATE TABLE avaliacoes (
+    avaliacao_id SERIAL PRIMARY KEY,
+    aluno_id INT NOT NULL, -- Chave estrangeira para a tabela Alunos
+    turma_id INT NOT NULL, -- Chave estrangeira para a tabela Turma
+    professor_id INT NOT NULL, -- Chave estrangeira para a tabela Professores
+    data_avaliacao TIMESTAMP NOT NULL,
+    tipoavaliacao VARCHAR(50) NOT NULL,
+    nota NUMERIC(5,2) NOT NULL,
+    observacoes TEXT,
+    FOREIGN KEY (aluno_id) REFERENCES alunos (aluno_id),
+    FOREIGN KEY (turma_id) REFERENCES turma (turma_id),
+    FOREIGN KEY (professor_id) REFERENCES professores (professor_id)
+);
+```
+
+## Campos da Model
+
+- **avaliacao_id**: Chave primária, auto-incremento.
+- **aluno_id**: ID do aluno avaliado (obrigatório).
+- **turma_id**: ID da turma relacionada (obrigatório).
+- **professor_id**: ID do professor responsável (obrigatório).
+- **data_avaliacao**: Data e hora da avaliação (obrigatório).
+- **tipoavaliacao**: Tipo da avaliação, por exemplo, "Prova", "Trabalho", etc. (obrigatório).
+- **nota**: Nota atribuída na avaliação (obrigatório).
+- **observacoes**: Observações adicionais sobre a avaliação (opcional).
+
+## Observações
+
+- Todos os campos de chave estrangeira são obrigatórios, garantindo o vínculo da avaliação com aluno, turma e professor.
+- O campo `nota` pode ser decimal, permitindo avaliações fracionadas.
+- O model é utilizado pelos controllers para realizar operações de CRUD no banco de dados.
+- O Sequelize pode gerenciar automaticamente os campos de data de criação e atualização, caso estejam definidos
+
+Arquivo: [`ModelAvaliacoes.js`](https://github.com/mafetrega/Projeto_ADS/blob/main/app/Models/ModelsAvaliacoes/ModelAvaliacoes.js).
+
+# Model Refeições
+# Model Comunicados
 Este arquivo define o modelo Sequelize para a tabela `comunicados` do banco de dados.
 
 ## Estrutura da Tabela
 
-A tabela `comunicados` armazena registros de comunicados e ocorrências relacionados a alunos e turmas.
+A tabela `comunicados` armazena registros de comunicados e ocorrências relacionados a alunos, turmas e responsáveis. Permite também comunicados gerais (sem vínculo obrigatório com aluno ou turma).
+
+### Exemplo de Estrutura SQL
 
 ```sql
 CREATE TABLE comunicados (
@@ -33,14 +77,23 @@ CREATE TABLE comunicados (
 ```
 
 ## Campos da Model
-* comunicado_id: Chave primária, auto-incremento.
-* aluno_id: ID do aluno relacionado ao comunicado.
-* turma_id: ID da turma relacionada ao comunicado.
-* data_publicacao: Data e hora da publicação do comunicado.
-* tipocomunicado: Tipo do comunicado, por exemplo, "Ocorrencia" ou "Comunicado".
-* titulo: Título do comunicado.
-* mensagem: Conteúdo do comunicado.
-* responsavel_id: ID do responsável relacionado ao comunicado.
+
+- **comunicado_id**: Chave primária, auto-incremento.
+- **aluno_id**: ID do aluno relacionado ao comunicado (pode ser nulo).
+- **turma_id**: ID da turma relacionada ao comunicado (pode ser nulo).
+- **data_publicacao**: Data e hora da publicação do comunicado (obrigatório).
+- **tipocomunicado**: Tipo do comunicado, por exemplo, "Ocorrencia" ou "Comunicado" (obrigatório).
+- **titulo**: Título do comunicado (obrigatório).
+- **mensagem**: Conteúdo do comunicado (obrigatório).
+- **responsavel_id**: ID do responsável relacionado ao comunicado (pode ser nulo).
 
 ## Observações
-As chaves estrangeiras das tabelas alunos, turmas e responsáveis, podem ser nulas caso o comunicado seja geral.
+
+- As chaves estrangeiras (`aluno_id`, `turma_id`, `responsavel_id`) podem ser nulas caso o comunicado seja geral.
+- O campo `tipocomunicado` diferencia entre comunicados gerais e ocorrências.
+- O Sequelize gerencia automaticamente os campos de data de criação e atualização, caso estejam definidos no model.
+- O model é utilizado pelos controllers para realizar operações de CRUD no banco de dados.
+
+---
+
+Arquivo: [`ModelComunicados.js`](https://github.com/mafetrega/Projeto_ADS/blob/main/app/Models/ModelsComunicados/ModelComunicados.js).
