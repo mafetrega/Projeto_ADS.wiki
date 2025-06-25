@@ -1,7 +1,7 @@
 Este banco de dados foi projetado para o Sistema Escolar, utilizando PostgreSQL. 
 Ele armazena informações essenciais para o gerenciamento de alunos, professores, turmas, frequência, avaliações, refeições e comunicados.
 
-#Tabelas
+# Tabelas
 
 ## 1. responsaveis
 Armazena os responsáveis pelos alunos.
@@ -72,7 +72,6 @@ WHERE professor_id = 1;
 
 ```
 
-
 ### 3. turma
 Representa as turmas da escola.
 - **turma_id** (PK)
@@ -81,7 +80,7 @@ Representa as turmas da escola.
 - anoletivo
 - descricao
 
-###Queries
+### Queries
 
 ```SQL
 -- SELECT todos
@@ -118,7 +117,7 @@ Armazena os alunos matriculados.
 - datamatricula
 - observacoes
 
-###Queries
+### Queries
 ```SQL
 -- SELECT todos
 SELECT * FROM alunos;
@@ -149,7 +148,7 @@ Registra a presença dos alunos.
 - presente
 - observacoes
 
-###Queries
+### Queries
 ```SQL
 -- SELECT todos
 SELECT * FROM frequencia;
@@ -182,7 +181,7 @@ Registra avaliações e notas dos alunos.
 - nota
 - observacoes
 
-###Queries
+### Queries
 ```SQL
 -- SELECT todos
 SELECT * FROM avaliacoes;
@@ -212,7 +211,27 @@ Registra as refeições servidas.
 - descricao
 - observacoes
 
+### Queries
+```SQL
+-- SELECT todos
+SELECT * FROM refeicoes;
 
+-- SELECT por ID
+SELECT * FROM refeicoes WHERE refeicao_id = 1;
+
+-- INSERT
+INSERT INTO refeicoes (data, tipo_refeicao, descricao, observacoes)
+VALUES ('2025-06-24', 'Almoço', 'Arroz, feijão e frango', '');
+
+-- UPDATE
+UPDATE refeicoes
+SET descricao = 'Arroz, feijão, frango e salada'
+WHERE refeicao_id = 1;
+
+-- DELETE
+DELETE FROM refeicoes
+WHERE refeicao_id = 1;
+```
 
 ### 8. comunicados
 Armazena comunicados e ocorrências.
@@ -224,6 +243,28 @@ Armazena comunicados e ocorrências.
 - titulo
 - mensagem
 - responsavel_id (FK → responsaveis, pode ser nulo)
+
+### Queries
+```SQL
+-- SELECT todos
+SELECT * FROM comunicados;
+
+-- SELECT por ID
+SELECT * FROM comunicados WHERE comunicado_id = 1;
+
+-- INSERT
+INSERT INTO comunicados (aluno_id, turma_id, data_publicacao, tipocomunicado, titulo, mensagem, responsavel_id)
+VALUES (NULL, 1, '2025-06-24', 'Aviso', 'Reunião de Pais', 'A reunião será dia 28/06 às 19h', NULL);
+
+-- UPDATE
+UPDATE comunicados
+SET titulo = 'Reunião de Pais e Mestres'
+WHERE comunicado_id = 1;
+
+-- DELETE
+DELETE FROM comunicados
+WHERE comunicado_id = 1;
+```
 
 ## Relacionamentos
 
