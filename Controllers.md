@@ -4,84 +4,85 @@
 ## Controller Turma
 ## Controller Frequencia
 ## Controller Avaliações
+# Controllers de Avaliações
 
-# Módulo de Avaliações
+Esta pasta contém os controllers responsáveis por toda a lógica de negócio relacionada às avaliações dos alunos. Cada controller implementa uma operação específica do CRUD (Create, Read, Update, Delete) para o recurso de avaliações.
 
-Este módulo é responsável pelo gerenciamento das avaliações dos alunos, incluindo criação, listagem, atualização, busca e remoção de avaliações.
+## Descrição dos Controllers
 
-## Estrutura
+- **InsertAvaliacoesController.js**
+  - **Função:** Cria uma nova avaliação.
+  - **Rota:** `POST /Avaliacoes`
+  - **Entrada esperada:**  
+    ```json
+    {
+      "aluno_id": 1,
+      "turma_id": 2,
+      "professor_id": 3,
+      "data_avaliacao": "2025-06-25",
+      "tipoavaliacao": "Prova",
+      "nota": 9.5,
+      "observacoes": "Ótimo desempenho"
+    }
+    ```
+  - **Saída:**  
+    - Sucesso: status 201 e o objeto da avaliação criada.
+    - Erro: status 500 e mensagem de erro.
 
-- **Controllers**: Lógica de negócio e manipulação das requisições HTTP.
-- **Models**: Definição da estrutura da tabela de avaliações no banco de dados.
-- **Routes**: Definição das rotas HTTP para acesso às funcionalidades de avaliações.
+- **ListAvaliacoesController.js**
+  - **Função:** Lista todas as avaliações cadastradas.
+  - **Rota:** `GET /Avaliacoes`
+  - **Saída:**  
+    - Sucesso: status 200 e array de avaliações.
+    - Erro: status 500 e mensagem de erro.
+
+- **GetAvaliacoesController.js**
+  - **Função:** Busca uma avaliação específica pelo ID.
+  - **Rota:** `GET /Avaliacoes/:id`
+  - **Saída:**  
+    - Sucesso: status 200 e objeto da avaliação.
+    - Não encontrado: status 404.
+    - Erro: status 500 e mensagem de erro.
+
+- **UpdateAvaliacoesController.js**
+  - **Função:** Atualiza os dados de uma avaliação existente.
+  - **Rota:** `PUT /Avaliacoes/:id`
+  - **Entrada esperada:**  
+    Campos a serem atualizados (mesmo formato do insert).
+  - **Saída:**  
+    - Sucesso: status 200 e avaliação atualizada.
+    - Não encontrado: status 404.
+    - Erro: status 500 e mensagem de erro.
+
+- **DeleteAvaliacoesController.js**
+  - **Função:** Remove uma avaliação do banco de dados.
+  - **Rota:** `DELETE /Avaliacoes/:id`
+  - **Saída:**  
+    - Sucesso: status 204 (sem conteúdo).
+    - Não encontrado: status 404.
+    - Erro: status 500 e mensagem de erro.
+
+## Observações Gerais
+
+- Todos os controllers utilizam o modelo `ModelAvaliacoes` para interagir com o banco de dados via Sequelize.
+- As respostas seguem o padrão REST, utilizando status HTTP adequados.
+- Os dados são recebidos e enviados em formato JSON.
+- É importante validar os dados recebidos antes de realizar operações no banco.
+
+## Exemplo de Fluxo
+
+1. **Criar avaliação:**  
+   Envie um `POST` para `/Avaliacoes` com os dados do aluno, turma, professor, data, tipo, nota e observações.
+2. **Listar avaliações:**  
+   Faça um `GET` em `/Avaliacoes` para obter todas as avaliações.
+3. **Buscar avaliação:**  
+   Faça um `GET` em `/Avaliacoes/:id` para obter uma avaliação específica.
+4. **Atualizar avaliação:**  
+   Envie um `PUT` para `/Avaliacoes/:id` com os campos a serem atualizados.
+5. **Remover avaliação:**  
+   Envie um `DELETE` para `/Avaliacoes/:id`.
 
 ---
-
-## Controllers (`app/Controllers/ControllersAvaliacoes/`)
-
-- **InsertAvaliacoesController.js**  
-  Cria uma nova avaliação no banco de dados.
-- **ListAvaliacoesController.js**  
-  Lista todas as avaliações cadastradas.
-- **GetAvaliacoesController.js**  
-  Busca uma avaliação específica pelo ID.
-- **UpdateAvaliacoesController.js**  
-  Atualiza os dados de uma avaliação existente.
-- **DeleteAvaliacoesController.js**  
-  Remove uma avaliação do banco de dados.
-
----
-
-## Model (`app/Models/ModelsAvaliacoes/ModelAvaliacoes.js`)
-
-Define o modelo Sequelize para a tabela de avaliações, incluindo os campos:
-- `aluno_id`
-- `turma_id`
-- `professor_id`
-- `data_avaliacao`
-- `tipoavaliacao`
-- `nota`
-- `observacoes`
-
----
-
-## Rotas (`routes/RoutesAvaliacoes/AvaliacoesRoutes.js`)
-
-Define as rotas REST para o recurso de avaliações:
-
-- `POST /Avaliacoes` — Cria uma nova avaliação.
-- `GET /Avaliacoes` — Lista todas as avaliações.
-- `GET /Avaliacoes/:id` — Busca uma avaliação específica.
-- `PUT /Avaliacoes/:id` — Atualiza uma avaliação.
-- `DELETE /Avaliacoes/:id` — Remove uma avaliação.
-
----
-
-## Exemplo de Uso
-
-```json
-POST /Avaliacoes
-{
-  "aluno_id": 1,
-  "turma_id": 2,
-  "professor_id": 3,
-  "data_avaliacao": "2025-06-25",
-  "tipoavaliacao": "Prova",
-  "nota": 9.5,
-  "observacoes": "Ótimo desempenho"
-}
-```
-
----
-
-## Observações
-
-- Certifique-se de que os IDs de aluno, turma e professor existam antes de criar uma avaliação.
-- O módulo utiliza Sequelize para interação com o banco de dados.
-
----
-
-Qualquer dúvida, consulte os arquivos de cada pasta para detalhes de implementação.
 
 ## Controller Refeições
 ## Controller Comunicados
