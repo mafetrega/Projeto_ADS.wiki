@@ -1,9 +1,9 @@
-## Controller Alunos
-## Controller Responsáveis
-## Controller Professores
-## Controller Turma
-## Controller Frequencia
-## Controller Avaliações
+# Controller Alunos
+# Controller Responsáveis
+# Controller Professores
+# Controller Turma
+# Controller Frequencia
+# Controller Avaliações
 Esta pasta contém os controllers responsáveis por toda a lógica de negócio relacionada às avaliações dos alunos. Cada controller implementa uma operação específica do CRUD (Create, Read, Update, Delete) para o recurso de avaliações.
 
 ## Descrição dos Controllers
@@ -82,8 +82,8 @@ Esta pasta contém os controllers responsáveis por toda a lógica de negócio r
 
 ---
 
-## Controller Refeições
-## Controller Comunicados
+# Controller Refeições
+# Controller Comunicados
 Esta pasta contém os controllers responsáveis por toda a lógica de negócio relacionada aos comunicados do sistema. Cada controller implementa uma operação específica do CRUD (Create, Read, Update, Delete) para o recurso de comunicados.
 
 ## Descrição dos Controllers
