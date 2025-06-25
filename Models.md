@@ -4,8 +4,6 @@
 # Model Turma
 # Model Frequencia
 # Model Avaliações
-# ModelAvaliacoes.js
-
 Este arquivo define o modelo Sequelize para a tabela `avaliacoes` do banco de dados.
 
 ## Estrutura da Tabela
