@@ -4,8 +4,6 @@
 ## Controller Turma
 ## Controller Frequencia
 ## Controller Avaliações
-# Controllers de Avaliações
-
 Esta pasta contém os controllers responsáveis por toda a lógica de negócio relacionada às avaliações dos alunos. Cada controller implementa uma operação específica do CRUD (Create, Read, Update, Delete) para o recurso de avaliações.
 
 ## Descrição dos Controllers
@@ -86,18 +84,77 @@ Esta pasta contém os controllers responsáveis por toda a lógica de negócio r
 
 ## Controller Refeições
 ## Controller Comunicados
+Esta pasta contém os controllers responsáveis por toda a lógica de negócio relacionada aos comunicados do sistema. Cada controller implementa uma operação específica do CRUD (Create, Read, Update, Delete) para o recurso de comunicados.
 
-### Listar Comunicados 
-Arquivo: [ListComunicadosController.js](https://github.com/mafetrega/Projeto_ADS/blob/main/app/Controllers/ControllersComunicados/ListComunicadosController.js)
+## Descrição dos Controllers
 
-Este arquivo implementa o controller responsável por listar os comunicados no sistema escolar. 
-Ele utiliza a Model [`ModelComunicados`](https://github.com/mafetrega/Projeto_ADS/blob/main/app/Models/ModelsComunicados/ModelComunicados.js) para acessar os dados no banco via Sequelize.
+- **InsertComunicadosController.js**
+  - **Função:** Cria um novo comunicado.
+  - **Rota:** `POST /Comunicados`
+  - **Entrada esperada:**  
+    ```json
+    {
+      "titulo": "Reunião de Pais",
+      "descricao": "Reunião na próxima sexta-feira.",
+      "data": "2025-06-25"
+    }
+    ```
+  - **Saída:**  
+    - Sucesso: status 201 e o objeto do comunicado criado.
+    - Erro: status 500 e mensagem de erro.
 
-### Funcionalidade
+- **ListComunicadosController.js**
+  - **Função:** Lista todos os comunicados cadastrados.
+  - **Rota:** `GET /Comunicados`
+  - **Saída:**  
+    - Sucesso: status 200 e array de comunicados.
+    - Erro: status 500 e mensagem de erro.
 
-- **Rota:** `GET /api/Comunicados`
-- **Descrição:** Retorna uma lista paginada de comunicados, ordenados pelo campo `comunicado_id` em ordem crescente.
-- **Paginação:**
-  - `limit`: Define a quantidade máxima de registros para retornar.
-  - `offset`: Define a quantidade de registros para pular antes de começar a listar.
+- **GetComunicadosController.js**
+  - **Função:** Busca um comunicado específico pelo ID.
+  - **Rota:** `GET /Comunicados/:id`
+  - **Saída:**  
+    - Sucesso: status 200 e objeto do comunicado.
+    - Não encontrado: status 404.
+    - Erro: status 500 e mensagem de erro.
+
+- **UpdateComunicadosController.js**
+  - **Função:** Atualiza os dados de um comunicado existente.
+  - **Rota:** `PUT /Comunicados/:id`
+  - **Entrada esperada:**  
+    Campos a serem atualizados (mesmo formato do insert).
+  - **Saída:**  
+    - Sucesso: status 200 e comunicado atualizado.
+    - Não encontrado: status 404.
+    - Erro: status 500 e mensagem de erro.
+
+- **DeleteComunicadosController.js**
+  - **Função:** Remove um comunicado do banco de dados.
+  - **Rota:** `DELETE /Comunicados/:id`
+  - **Saída:**  
+    - Sucesso: status 204 (sem conteúdo).
+    - Não encontrado: status 404.
+    - Erro: status 500 e mensagem de erro.
+
+## Observações Gerais
+
+- Todos os controllers utilizam o modelo `ModelComunicados` para interagir com o banco de dados via Sequelize.
+- As respostas seguem o padrão REST, utilizando status HTTP adequados.
+- Os dados são recebidos e enviados em formato JSON.
+- É importante validar os dados recebidos antes de realizar operações no banco.
+
+## Exemplo de Fluxo
+
+1. **Criar comunicado:**  
+   Envie um `POST` para `/Comunicados` com os dados do comunicado.
+2. **Listar comunicados:**  
+   Faça um `GET` em `/Comunicados` para obter todos os comunicados.
+3. **Buscar comunicado:**  
+   Faça um `GET` em `/Comunicados/:id` para obter um comunicado específico.
+4. **Atualizar comunicado:**  
+   Envie um `PUT` para `/Comunicados/:id` com os campos a serem atualizados.
+5. **Remover comunicado:**  
+   Envie um `DELETE` para `/Comunicados/:id`.
+
+---
 
