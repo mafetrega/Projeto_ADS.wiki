@@ -1,11 +1,9 @@
-# Banco de Dados - Sistema Escolar
-
 Este banco de dados foi projetado para o Sistema Escolar, utilizando PostgreSQL. 
 Ele armazena informações essenciais para o gerenciamento de alunos, professores, turmas, frequência, avaliações, refeições e comunicados.
 
-## Estrutura das Tabelas
+#Tabelas
 
-### 1. responsaveis
+## 1. responsaveis
 Armazena os responsáveis pelos alunos.
 - **responsavel_id** (PK)
 - nome
@@ -15,7 +13,30 @@ Armazena os responsáveis pelos alunos.
 - endereco
 - observacoes
 
-### 2. professores
+### Queries
+```SQL
+-- SELECT todos
+SELECT * FROM responsaveis;
+
+-- SELECT por ID
+SELECT * FROM responsaveis WHERE responsavel_id = 1;
+
+-- INSERT
+INSERT INTO responsaveis (nome, parentesco, telefone, email, endereco, observacoes)
+VALUES ('João Silva', 'Pai', '11999999999', 'joao@email.com', 'Rua A, 123', 'Nenhuma');
+
+-- UPDATE
+UPDATE responsaveis
+SET telefone = '11988888888'
+WHERE responsavel_id = 1;
+
+-- DELETE
+DELETE FROM responsaveis
+WHERE responsavel_id = 1;
+
+```
+
+## 2. professores
 Armazena os professores da escola.
 - **professor_id** (PK)
 - nome
@@ -27,6 +48,30 @@ Armazena os professores da escola.
 - formacao
 - data_admissao
 - observacoes
+
+### Queries
+```SQL
+-- SELECT todos
+SELECT * FROM professores;
+
+-- SELECT por ID
+SELECT * FROM professores WHERE professor_id = 1;
+
+-- INSERT
+INSERT INTO professores (nome, data_nascimento, sexo, endereco, telefone, email, formacao, data_admissao, observacoes)
+VALUES ('Maria Souza', '1980-03-25', 'F', 'Rua B, 456', '11977777777', 'maria@email.com', 'Pedagogia', '2020-01-10', '');
+
+-- UPDATE
+UPDATE professores
+SET endereco = 'Rua Nova, 789'
+WHERE professor_id = 1;
+
+-- DELETE
+DELETE FROM professores
+WHERE professor_id = 1;
+
+```
+
 
 ### 3. turma
 Representa as turmas da escola.
@@ -112,5 +157,5 @@ Os dados de exemplo são inseridos por [`docker/postgres/init/inserts.sql`](http
 ## Observações
 
 - Os campos opcionais (NULL) permitem comunicados gerais para turmas ou toda a escola.
-
+- Os INSERTS devem ser feitos na ordem em que as tabelas constam nessa documentação, pois dependem dos relacionamentos.
 ---
