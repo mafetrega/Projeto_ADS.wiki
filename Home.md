@@ -136,14 +136,7 @@ O objetivo é gerenciar informações de alunos, professores, turmas, frequênci
 * [Model Comunicados](Models#model-comunicados)
 
 ## Rotas
-* [Rotas Alunos](Rotas#rotas-alunos)
-* [Rotas Responsáveis](Rotas#rotas-responsaveis)
-* [Rotas Professores](Rotas#rotas-professores)
-* [Rotas Turma](Rotas#rotas-turma)
-* [Rotas Frequencia](Rotas#rotas-frequencia)
-* [Rotas Avaliações](Rotas#rotas-avaliacoes)
-* [Rotas Refeições](Rotas#rotas-refeicoes)
-* [Rotas Comunicados](Rotas#rotas-comunicados)
+* [Rotas](Rotas)
 
 ## Autores
 
