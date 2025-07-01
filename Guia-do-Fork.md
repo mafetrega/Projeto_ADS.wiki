@@ -41,7 +41,7 @@ upstream  https://github.com/mafetrega/Projeto_ADS.git (push)
 
 ### 1. Configuração do Projeto
 
-Siga as instruções do [README principal](https://github.com/mafetrega/Projeto_ADS) para configurar o ambiente de desenvolvimento
+Siga as instruções do [README principal](https://github.com/mafetrega/Projeto_ADS?tab=readme-ov-file#projeto-3%C2%BA-semestre---sistema-escolar) para configurar o ambiente de desenvolvimento
 
 ## Mantendo seu Fork Atualizado
 
