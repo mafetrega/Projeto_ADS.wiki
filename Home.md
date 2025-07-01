@@ -38,33 +38,70 @@ O objetivo é gerenciar informações de alunos, professores, turmas, frequênci
 ```
 ## Como rodar o projeto
 
-1. **Clone o repositório**  
-   ```ini
+1. Clonar o repositório:
+
+   ```sh
    git clone https://github.com/mafetrega/Projeto_ADS.git
    ```
 
-2. **Configure o arquivo `.env`**  
-   No windows:
+2. Entrar na pasta do projeto:
 
-   ```ini
+   ```sh
+   cd Projeto_ADS
+   ```
+
+3. Criar o arquivo `.env` na raiz do projeto copiando o `.env.example`:
+
+   > No Windows:
+
+   ```sh
    copy .env.example .env
    ```
 
-   No linux:
+   > No Linux:
 
-   ```ini
+   ```sh
    cp .env.example .env
    ```
 
-3. **Suba os containers com Docker Compose**  
-   ```ini
+4. Abra o Projeto no VS Code
+
+   ```sh
+   code .
+   ```
+
+5. Abrir o arquivo `.env` recém criado e preencher os campos abaixo:
+
+   ```env
+   POSTGRES_HOST=postgres_host
+   POSTGRES_PORT=5432
+   POSTGRES_USER=meu_usuario
+   POSTGRES_PASSWORD=minha_senha
+   POSTGRES_DB=Sistema_Escolar
+   ```
+
+6. Instalar as dependências:
+
+   ```sh
+   npm install
+   ```
+
+7. Subir a aplicação com Docker Compose:
+
+   > Docker Compose tradicional:
+
+   ```sh
    docker-compose up --build
    ```
 
-4. **Acesse a aplicação**  
+   > Docker Compose moderno:
+
+   ```sh
+   docker compose up --build
+   ```
+
+8. **Acesse a aplicação**  
    - (http://localhost:8080)
-
-
 ## Tecnologias Utilizadas
 
 - Node.js
