@@ -412,8 +412,8 @@ curl -X DELETE http://localhost:3000/api/Alunos/1
 
 ## Notas Importantes
 
-**Validação:** Os campos obrigatórios devem ser fornecidos nas operações de criação
-**IDs:** Os IDs são gerados automaticamente pelo sistema e são do tipo INTEGER
-**Relacionamentos:** Alguns recursos podem ter relacionamentos com outros (ex: aluno_id em avaliações)
+* **Validação:** Os campos obrigatórios devem ser fornecidos nas operações de criação
+* **IDs:** Os IDs são gerados automaticamente pelo sistema e são do tipo INTEGER
+* **Relacionamentos:** Alguns recursos podem ter relacionamentos com outros (ex: aluno_id em avaliações)
 
 ---
