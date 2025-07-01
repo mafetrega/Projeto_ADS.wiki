@@ -116,27 +116,13 @@ O objetivo é gerenciar informações de alunos, professores, turmas, frequênci
 ![](https://github.com/mafetrega/Projeto_ADS/blob/main/docs/mer.png)
 
 ## Controllers
-* [Controller Alunos](Controllers#controller-alunos)
-* [Controller Responsáveis](Controllers#controller-responsaveis)
-* [Controller Professores](Controllers#controller-professores)
-* [Controller Turma](Controllers#controller-turma)
-* [Controller Frequencia](Controllers#controller-frequencia)
-* [Controller Avaliações](Controllers#controller-avaliacoes)
-* [Controller Refeições](Controllers#controller-refeicoes)
-* [Controller Comunicados](Controllers#controller-comunicados)
+* [Controller](Controllers)
 
 ## Models
-* [Model Alunos](Models#model-alunos)
-* [Model Responsáveis](Models#model-responsaveis)
-* [Model Professores](Models#model-professores)
-* [Model Turma](Models#model-turma)
-* [Model Frequencia](Models#model-frequencia)
-* [Model Avaliações](Models#model-avaliacoes)
-* [Model Refeições](Models#model-refeicoes)
-* [Model Comunicados](Models#model-comunicados)
+* [Models](Models)
 
 ## Rotas
-* [Rotas](Rotas)
+* [Rotas](Routes)
 
 ## Autores
 
