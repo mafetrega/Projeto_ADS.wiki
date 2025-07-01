@@ -1,6 +1,4 @@
-# Documentação dos Models
-
-Esta documentação descreve todos os models Sequelize utilizados no sistema educacional. Cada model representa uma tabela no banco de dados PostgreSQL e define a estrutura, relacionamentos e validações dos dados.
+Esta documentação descreve todos os models Sequelize utilizados no sistema. Cada model representa uma tabela no banco de dados PostgreSQL e define a estrutura, relacionamentos e validações dos dados.
 
 ---
 
