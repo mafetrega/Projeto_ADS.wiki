@@ -383,33 +383,6 @@ Gerenciamento das turmas escolares.
 
 ---
 
-## Exemplos de Uso
-
-### Usando cURL
-
-```bash
-# Listar todos os alunos
-curl -X GET http://localhost:3000/api/Alunos
-
-# Buscar aluno específico
-curl -X GET http://localhost:3000/api/Alunos/1
-
-# Criar novo aluno
-curl -X POST http://localhost:3000/api/Alunos \
-  -H "Content-Type: application/json" \
-  -d '{"nome": "João Silva"}'
-
-# Atualizar aluno
-curl -X PUT http://localhost:3000/api/Alunos/1 \
-  -H "Content-Type: application/json" \
-  -d '{"nome": "João Silva Santos"}'
-
-# Deletar aluno
-curl -X DELETE http://localhost:3000/api/Alunos/1
-```
-
----
-
 ## Notas Importantes
 
 * **Validação:** Os campos obrigatórios devem ser fornecidos nas operações de criação
