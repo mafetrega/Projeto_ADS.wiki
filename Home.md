@@ -86,7 +86,6 @@ O objetivo é gerenciar informações de alunos, professores, turmas, frequênci
 * [Controller Frequencia](Controllers#controller-frequencia)
 * [Controller Avaliações](Controllers#controller-avaliacoes)
 * [Controller Refeições](Controllers#controller-refeicoes)
-* [Controller Ocorrencias](Controllers#controller-ocorrencias)
 * [Controller Comunicados](Controllers#controller-comunicados)
 
 ## Models
@@ -97,7 +96,6 @@ O objetivo é gerenciar informações de alunos, professores, turmas, frequênci
 * [Model Frequencia](Models#model-frequencia)
 * [Model Avaliações](Models#model-avaliacoes)
 * [Model Refeições](Models#model-refeicoes)
-* [Model Ocorrencias](Models#model-ocorrencias)
 * [Model Comunicados](Models#model-comunicados)
 
 ## Rotas
@@ -108,7 +106,6 @@ O objetivo é gerenciar informações de alunos, professores, turmas, frequênci
 * [Rotas Frequencia](Rotas#rotas-frequencia)
 * [Rotas Avaliações](Rotas#rotas-avaliacoes)
 * [Rotas Refeições](Rotas#rotas-refeicoes)
-* [Rotas Ocorrencias](Rotas#rotas-ocorrencias)
 * [Rotas Comunicados](Rotas#rotas-comunicados)
 
 ## Autores
