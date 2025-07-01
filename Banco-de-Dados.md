@@ -1,7 +1,7 @@
 Este banco de dados foi projetado para o Sistema Escolar, utilizando PostgreSQL. 
 Ele armazena informações essenciais para o gerenciamento de alunos, professores, turmas, frequência, avaliações, refeições e comunicados.
 
-![](https://github.com/mafetrega/Projeto_ADS/blob/main/docs/Diagrama.png)
+![](https://github.com/mafetrega/Projeto_ADS/blob/main/docs/mer.png)
 
 ## 1. responsaveis
 Armazena os responsáveis pelos alunos.
