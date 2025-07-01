@@ -1,5 +1,3 @@
-# Fork do Projeto Sistema Escolar
-
 Este guia explica como fazer fork, atualizar, contribuir e gerenciar sua cópia do projeto Sistema Escolar.
 
 ## Como Fazer Fork
@@ -43,26 +41,9 @@ upstream  https://github.com/mafetrega/Projeto_ADS.git (push)
 
 ### 1. Configuração do Projeto
 
-Siga as instruções do [README principal](README.md) para configurar o ambiente de desenvolvimento:
+Siga as instruções do [README principal](https://github.com/mafetrega/Projeto_ADS) para configurar o ambiente de desenvolvimento
 
-```powershell
-# Copie o arquivo de ambiente
-copy .env.example .env
-
-# Instale as dependências
-npm install
-
-# Configure as variáveis no arquivo .env
-# POSTGRES_HOST=postgres_host
-# POSTGRES_PORT=5432
-# POSTGRES_USER=meu_usuario
-# POSTGRES_PASSWORD=minha_senha
-# POSTGRES_DB=Sistema_Escolar
-```
-
-## 🔄 Mantendo seu Fork Atualizado
-
-### Método Simples (Recomendado)
+## Mantendo seu Fork Atualizado
 
 ```powershell
 # 1. Vá para a branch main
@@ -78,7 +59,7 @@ git merge upstream/main
 git push origin main
 ```
 
-## 💻 Fazendo Alterações e Commits
+## Fazendo Alterações e Commits
 
 ### 1. Crie uma Branch para sua Feature
 
@@ -114,7 +95,7 @@ git commit -m "mensagem do commit"
 git push origin feature/minha-nova-funcionalidade
 ```
 
-## 📤 Criando Pull Requests
+## Pull Requests
 
 ### 1. No GitHub
 
@@ -125,9 +106,7 @@ git push origin feature/minha-nova-funcionalidade
 5. Clique em **"Create pull request"**
 
 
-## 🛠️ Comandos Git Essenciais
-
-### Comandos Básicos
+## Comandos Git Básicos
 
 ```powershell
 # Status do repositório
