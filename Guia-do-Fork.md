@@ -37,7 +37,7 @@ upstream  https://github.com/mafetrega/Projeto_ADS.git (fetch)
 upstream  https://github.com/mafetrega/Projeto_ADS.git (push)
 ```
 
-## ⚙️ Configurando o Ambiente
+## Configurando o Ambiente
 
 ### 1. Configuração do Projeto
 
