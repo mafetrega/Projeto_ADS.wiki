@@ -1,6 +1,4 @@
-# Documentação dos Controllers
-
-Esta documentação descreve todos os controllers responsáveis pela lógica de negócio do sistema educacional. Cada controller implementa operações CRUD (Create, Read, Update, Delete) para seus respectivos recursos.
+Esta documentação descreve todos os controllers responsáveis pela lógica de negócio do sistema. Cada controller implementa operações CRUD (Create, Read, Update, Delete) para seus respectivos recursos.
 
 ## Estrutura Geral
 
