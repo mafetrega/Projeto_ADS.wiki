@@ -424,6 +424,3 @@ Cada conjunto de controllers está organizado em sua própria pasta:
 - **Constants** - Constantes da aplicação (status HTTP, etc.)
 
 ---
-
-*Documentação gerada para o Sistema de Gestão Educacional - Projeto ADS*
-*Última atualização: 1 de julho de 2025*
